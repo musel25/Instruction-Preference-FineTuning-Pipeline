@@ -1,0 +1,2 @@
+name: orpo
+entrypoint: src/train_preference.py

@@ -1,0 +1,7 @@
+loader: jsonl  # or 'hf'
+path: data/pref_train.jsonl  # local JSONL with {'prompt','chosen','rejected'}
+name: null
+split: train
+prompt_field: prompt
+chosen_field: chosen
+rejected_field: rejected

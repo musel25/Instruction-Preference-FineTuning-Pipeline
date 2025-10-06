@@ -1,0 +1,5 @@
+# Set this to your 3B Mistral-compatible model on Hugging Face.
+# Example placeholder; ensure you have access to the model.
+name: mistralai/open-mistral-3b
+trust_remote_code: true
+torch_dtype: bf16

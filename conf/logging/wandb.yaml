@@ -1,0 +1,8 @@
+wandb:
+  enabled: true
+  project: ipft
+  entity: null
+mlflow:
+  enabled: false
+  tracking_uri: null
+  experiment_name: ipft

@@ -1,0 +1,8 @@
+wandb:
+  enabled: false
+  project: ipft
+  entity: null
+mlflow:
+  enabled: true
+  tracking_uri: http://127.0.0.1:5000
+  experiment_name: ipft

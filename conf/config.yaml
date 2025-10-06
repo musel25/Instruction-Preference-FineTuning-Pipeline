@@ -1,0 +1,13 @@
+defaults:
+  - stage: sft
+  - model: mistral3b
+  - data: sft_example
+  - train: sft_default
+  - lora: none
+  - quant: none
+  - runtime: default
+  - logging: off
+  - dist: none
+
+project: ipft-pipeline
+

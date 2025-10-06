@@ -1,0 +1,3 @@
+{"prompt": "Summarize: The quick brown fox jumps over the lazy dog.", "chosen": "A quick fox leaps over a lazy dog.", "rejected": "Dogs and foxes are animals."}
+{"prompt": "Give a polite response to: 'Your product is terrible!'", "chosen": "I'm sorry to hear that. Could you share what went wrong so I can help?", "rejected": "You're wrong; it's great."}
+{"prompt": "Rewrite more concisely: 'I am of the opinion that this is acceptable.'", "chosen": "I think this is acceptable.", "rejected": "I am of the opinion that this is okay in my humble opinion."}

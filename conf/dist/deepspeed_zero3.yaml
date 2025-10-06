@@ -1,0 +1,3 @@
+backend: deepspeed
+deepspeed_config: conf/deepspeed/zero3.json
+fsdp_policy: null

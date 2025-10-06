@@ -1,0 +1,9 @@
+backend: fsdp
+deepspeed_config: null
+fsdp_policy:
+  fsdp: "full_shard auto_wrap"
+  fsdp_config:
+    min_num_params: 1e8
+    auto_wrap_policy: "TRANSFORMER_BASED_WRAP"
+    transform_layer_cls_to_wrap:
+      - MistralDecoderLayer

@@ -1,0 +1,6 @@
+loader: hf
+path: databricks/databricks-dolly-15k
+name: null
+split: train
+format: dolly
+text_field: text

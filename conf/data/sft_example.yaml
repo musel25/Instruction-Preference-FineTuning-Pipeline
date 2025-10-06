@@ -1,0 +1,5 @@
+loader: jsonl  # or 'hf'
+path: data/sft_train.jsonl  # local JSONL with {'text': ...}
+name: null
+split: train
+text_field: text
